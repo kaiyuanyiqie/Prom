@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default palette: 青绿 (the original brand colors). Every other
+         palette inherits this theme and only overrides the hs* colors,
+         so switching palettes changes colors and nothing else. -->
+    <style name="Theme.HotShare" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="hsPageBg">@color/page_bg</item>
+        <item name="hsCardBg">@color/card_bg</item>
+        <item name="hsCardStroke">@color/card_stroke</item>
+        <item name="hsTextPrimary">@color/text_primary</item>
+        <item name="hsTextSecondary">@color/text_secondary</item>
+        <item name="hsAccent">@color/accent</item>
+        <item name="hsAccentDark">@color/accent_dark</item>
+        <item name="hsGradientStart">@color/gradient_start</item>
+        <item name="hsGradientMid">@color/gradient_mid</item>
+        <item name="hsGradientEnd">@color/gradient_end</item>
+        <item name="hsPillBg">@color/pill_bg</item>
+        <item name="hsRing">@color/ring</item>
+        <item name="android:windowBackground">?attr/hsPageBg</item>
+        <item name="android:statusBarColor">?attr/hsPageBg</item>
+        <item name="android:navigationBarColor">?attr/hsPageBg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorAccent">?attr/hsAccent</item>
+    </style>
+
+    <style name="Theme.HotShare.Blue" parent="Theme.HotShare">
+        <item name="hsPageBg">@color/blue_page_bg</item>
+        <item name="hsCardStroke">@color/blue_card_stroke</item>
+        <item name="hsTextPrimary">@color/blue_text_primary</item>
+        <item name="hsTextSecondary">@color/blue_text_secondary</item>
+        <item name="hsAccent">@color/blue_accent</item>
+        <item name="hsAccentDark">@color/blue_accent_dark</item>
+        <item name="hsGradientStart">@color/blue_gradient_start</item>
+        <item name="hsGradientMid">@color/blue_gradient_mid</item>
+        <item name="hsGradientEnd">@color/blue_gradient_end</item>
+        <item name="hsPillBg">@color/blue_pill_bg</item>
+        <item name="hsRing">@color/blue_ring</item>
+    </style>
+
+    <style name="Theme.HotShare.Rose" parent="Theme.HotShare">
+        <item name="hsPageBg">@color/rose_page_bg</item>
+        <item name="hsCardStroke">@color/rose_card_stroke</item>
+        <item name="hsTextPrimary">@color/rose_text_primary</item>
+        <item name="hsTextSecondary">@color/rose_text_secondary</item>
+        <item name="hsAccent">@color/rose_accent</item>
+        <item name="hsAccentDark">@color/rose_accent_dark</item>
+        <item name="hsGradientStart">@color/rose_gradient_start</item>
+        <item name="hsGradientMid">@color/rose_gradient_mid</item>
+        <item name="hsGradientEnd">@color/rose_gradient_end</item>
+        <item name="hsPillBg">@color/rose_pill_bg</item>
+        <item name="hsRing">@color/rose_ring</item>
+    </style>
+
+    <style name="Theme.HotShare.Sunset" parent="Theme.HotShare">
+        <item name="hsPageBg">@color/sunset_page_bg</item>
+        <item name="hsCardStroke">@color/sunset_card_stroke</item>
+        <item name="hsTextPrimary">@color/sunset_text_primary</item>
+        <item name="hsTextSecondary">@color/sunset_text_secondary</item>
+        <item name="hsAccent">@color/sunset_accent</item>
+        <item name="hsAccentDark">@color/sunset_accent_dark</item>
+        <item name="hsGradientStart">@color/sunset_gradient_start</item>
+        <item name="hsGradientMid">@color/sunset_gradient_mid</item>
+        <item name="hsGradientEnd">@color/sunset_gradient_end</item>
+        <item name="hsPillBg">@color/sunset_pill_bg</item>
+        <item name="hsRing">@color/sunset_ring</item>
+    </style>
+
+    <style name="Theme.HotShare.Violet" parent="Theme.HotShare">
+        <item name="hsPageBg">@color/violet_page_bg</item>
+        <item name="hsCardStroke">@color/violet_card_stroke</item>
+        <item name="hsTextPrimary">@color/violet_text_primary</item>
+        <item name="hsTextSecondary">@color/violet_text_secondary</item>
+        <item name="hsAccent">@color/violet_accent</item>
+        <item name="hsAccentDark">@color/violet_accent_dark</item>
+        <item name="hsGradientStart">@color/violet_gradient_start</item>
+        <item name="hsGradientMid">@color/violet_gradient_mid</item>
+        <item name="hsGradientEnd">@color/violet_gradient_end</item>
+        <item name="hsPillBg">@color/violet_pill_bg</item>
+        <item name="hsRing">@color/violet_ring</item>
+    </style>
+
+    <!-- Palette 深青夜间: the one dark palette. It stands on the dark
+         AppCompat base (not the light default) so dialogs, inputs and
+         other system-tinted surfaces go dark too; every hs* attribute
+         is set explicitly, layouts do not change. -->
+    <style name="Theme.HotShare.DeepNight" parent="Theme.AppCompat.NoActionBar">
+        <item name="hsPageBg">@color/night_page_bg</item>
+        <item name="hsCardBg">@color/night_card_bg</item>
+        <item name="hsCardStroke">@color/night_card_stroke</item>
+        <item name="hsTextPrimary">@color/night_text_primary</item>
+        <item name="hsTextSecondary">@color/night_text_secondary</item>
+        <item name="hsAccent">@color/night_accent</item>
+        <item name="hsAccentDark">@color/night_accent_dark</item>
+        <item name="hsGradientStart">@color/night_gradient_start</item>
+        <item name="hsGradientMid">@color/night_gradient_mid</item>
+        <item name="hsGradientEnd">@color/night_gradient_end</item>
+        <item name="hsPillBg">@color/night_pill_bg</item>
+        <item name="hsRing">@color/night_ring</item>
+        <item name="android:windowBackground">?attr/hsPageBg</item>
+        <item name="android:statusBarColor">?attr/hsPageBg</item>
+        <item name="android:navigationBarColor">?attr/hsPageBg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">?attr/hsAccent</item>
+    </style>
+
+    <style name="TextTitle" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">?attr/hsTextPrimary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextBody" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">?attr/hsTextPrimary</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextSecondary" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">?attr/hsTextSecondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

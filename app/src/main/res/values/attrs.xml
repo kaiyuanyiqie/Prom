@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HotShare palette attributes: every themed surface resolves its
+         colors through these, so a palette switch is purely a theme
+         change — layouts never move. -->
+    <attr name="hsPageBg" format="color" />
+    <attr name="hsCardBg" format="color" />
+    <attr name="hsCardStroke" format="color" />
+    <attr name="hsTextPrimary" format="color" />
+    <attr name="hsTextSecondary" format="color" />
+    <attr name="hsAccent" format="color" />
+    <attr name="hsAccentDark" format="color" />
+    <attr name="hsGradientStart" format="color" />
+    <attr name="hsGradientMid" format="color" />
+    <attr name="hsGradientEnd" format="color" />
+    <attr name="hsPillBg" format="color" />
+    <attr name="hsRing" format="color" />
+</resources>

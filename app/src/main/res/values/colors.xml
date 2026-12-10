@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default palette （青绿） — the original brand colors. -->
+    <color name="page_bg">#F6FAF8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E2EFEA</color>
+    <color name="text_primary">#17352E</color>
+    <color name="text_secondary">#6E8B81</color>
+    <color name="accent">#0BBF9F</color>
+    <color name="accent_dark">#089E83</color>
+    <color name="gradient_start">#34D399</color>
+    <color name="gradient_mid">#2DD4BF</color>
+    <color name="gradient_end">#06B6D4</color>
+    <color name="pill_bg">#EAF7F2</color>
+    <color name="ring">#BFE8DC</color>
+
+    <!-- Palette 海蓝 -->
+    <color name="blue_page_bg">#F4F8FE</color>
+    <color name="blue_card_stroke">#DCE9F8</color>
+    <color name="blue_text_primary">#16283C</color>
+    <color name="blue_text_secondary">#647E99</color>
+    <color name="blue_accent">#2E9BFF</color>
+    <color name="blue_accent_dark">#1B78D6</color>
+    <color name="blue_gradient_start">#38BDF8</color>
+    <color name="blue_gradient_mid">#3B82F6</color>
+    <color name="blue_gradient_end">#6366F1</color>
+    <color name="blue_pill_bg">#E7F1FE</color>
+    <color name="blue_ring">#BFDDFB</color>
+
+    <!-- Palette 玫粉 -->
+    <color name="rose_page_bg">#FDF6F8</color>
+    <color name="rose_card_stroke">#F6DEE6</color>
+    <color name="rose_text_primary">#3A1F2B</color>
+    <color name="rose_text_secondary">#9A7585</color>
+    <color name="rose_accent">#EC5F83</color>
+    <color name="rose_accent_dark">#D63D68</color>
+    <color name="rose_gradient_start">#FFB3C7</color>
+    <color name="rose_gradient_mid">#FB7185</color>
+    <color name="rose_gradient_end">#E75480</color>
+    <color name="rose_pill_bg">#FDEAF0</color>
+    <color name="rose_ring">#F8CDD9</color>
+
+    <!-- Palette 暖橙 -->
+    <color name="sunset_page_bg">#FDF8F1</color>
+    <color name="sunset_card_stroke">#F5E3CE</color>
+    <color name="sunset_text_primary">#3A2718</color>
+    <color name="sunset_text_secondary">#9A7F63</color>
+    <color name="sunset_accent">#F5822A</color>
+    <color name="sunset_accent_dark">#DE6A12</color>
+    <color name="sunset_gradient_start">#FBBF24</color>
+    <color name="sunset_gradient_mid">#FB923C</color>
+    <color name="sunset_gradient_end">#F43F5E</color>
+    <color name="sunset_pill_bg">#FBF0DF</color>
+    <color name="sunset_ring">#F6DDB9</color>
+
+    <!-- Palette 紫韵 -->
+    <color name="violet_page_bg">#F8F6FE</color>
+    <color name="violet_card_stroke">#E4DEF8</color>
+    <color name="violet_text_primary">#2A2140</color>
+    <color name="violet_text_secondary">#7E739E</color>
+    <color name="violet_accent">#8B5CF6</color>
+    <color name="violet_accent_dark">#7440E0</color>
+    <color name="violet_gradient_start">#C4B5FD</color>
+    <color name="violet_gradient_mid">#A78BFA</color>
+    <color name="violet_gradient_end">#6366F1</color>
+    <color name="violet_pill_bg">#EFEAFB</color>
+    <color name="violet_ring">#D8CFF7</color>
+
+    <!-- Palette 深青夜间 (dark) -->
+    <color name="night_page_bg">#0A211D</color>
+    <color name="night_card_bg">#122E29</color>
+    <color name="night_card_stroke">#1E453D</color>
+    <color name="night_text_primary">#E3F2ED</color>
+    <color name="night_text_secondary">#8FB3A9</color>
+    <color name="night_accent">#14B8A6</color>
+    <color name="night_accent_dark">#2DD4BF</color>
+    <color name="night_gradient_start">#0D9488</color>
+    <color name="night_gradient_mid">#14B8A6</color>
+    <color name="night_gradient_end">#0E7490</color>
+    <color name="night_pill_bg">#173A33</color>
+    <color name="night_ring">#1F554B</color>
+
+    <color name="danger">#E2604F</color>
+    <color name="white">#FFFFFF</color>
+</resources>

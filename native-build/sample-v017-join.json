@@ -1,0 +1,62 @@
+{
+ "log": {
+  "level": "warn",
+  "timestamp": true
+ },
+ "dns": {
+  "servers": [
+   {
+    "type": "https",
+    "tag": "remote",
+    "server": "dns.google",
+    "detour": "proxy"
+   },
+   {
+    "type": "local",
+    "tag": "local"
+   }
+  ],
+  "final": "remote",
+  "strategy": "prefer_ipv4"
+ },
+ "inbounds": [
+  {
+   "type": "tun",
+   "tag": "tun",
+   "address": [
+    "172.19.0.1/30"
+   ],
+   "mtu": 1500,
+   "auto_route": true,
+   "strict_route": true,
+   "stack": "mixed"
+  }
+ ],
+ "outbounds": [
+  {
+   "type": "http",
+   "tag": "proxy",
+   "server": "192.168.43.1",
+   "server_port": 10809
+  },
+  {
+   "type": "direct",
+   "tag": "direct"
+  }
+ ],
+ "route": {
+  "rules": [
+   {
+    "protocol": "dns",
+    "action": "hijack-dns"
+   },
+   {
+    "ip_is_private": true,
+    "outbound": "direct"
+   }
+  ],
+  "final": "proxy",
+  "auto_detect_interface": true,
+  "default_domain_resolver": "local"
+ }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <SurfaceView
+        android:id="@+id/scanSurface"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <org.freeway.share.ui.ScanFrameView
+        android:id="@+id/scanFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Join mode only: standing reminder that the hotspot comes first -->
+    <TextView
+        android:id="@+id/scanJoinHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_card"
+        android:lineSpacingMultiplier="1.4"
+        android:padding="14dp"
+        android:text="@string/join_hotspot_hint"
+        android:textColor="?attr/hsTextPrimary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="48dp"
+        android:text="@string/scan_hint"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp" />
+</FrameLayout>
