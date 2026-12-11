@@ -1,6 +1,7 @@
 package org.freeway.share.core
 
 import android.content.Context
+import org.freeway.share.R
 import java.io.File
 import java.io.PrintWriter
 import java.io.StringWriter
@@ -46,7 +47,7 @@ object CrashGuard {
     fun consumeConnectReport(context: Context): String? {
         val session = ConnectTrace.unfinishedSession(context) ?: return null
         val builder = StringBuilder()
-        builder.append("上次连接没有走完，最后停在这一步：\n")
+        builder.append(context.getString(R.string.crash_connect_incomplete))
         builder.append(session)
         val boxDir = File(context.filesDir, "hotshare/box")
         val liveLog = File(boxDir, "CrashReport-hotshare.log")
@@ -65,7 +66,7 @@ object CrashGuard {
                 null
             }
             if (!tail.isNullOrBlank()) {
-                builder.append("\n\n--- 核心崩溃记录 (${source.name}) ---\n")
+                builder.append(context.getString(R.string.crash_core_log_header, source.name))
                 builder.append(tail)
             }
         }

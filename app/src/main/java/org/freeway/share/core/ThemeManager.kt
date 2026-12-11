@@ -6,12 +6,13 @@ import android.util.TypedValue
 import androidx.annotation.AttrRes
 import androidx.annotation.ColorInt
 import androidx.annotation.StyleRes
+import androidx.annotation.StringRes
 import org.freeway.share.R
 
 /** One selectable color palette. Swatch colors mirror the theme resources. */
 data class Palette(
     val id: String,
-    val displayName: String,
+    @StringRes val nameRes: Int,
     @StyleRes val themeRes: Int,
     @ColorInt val gradientStart: Int,
     @ColorInt val gradientMid: Int,
@@ -31,27 +32,27 @@ object ThemeManager {
 
     val palettes: List<Palette> = listOf(
         Palette(
-            "teal", "青绿", R.style.Theme_HotShare,
+            "teal", R.string.theme_name_teal, R.style.Theme_HotShare,
             0xFF34D399.toInt(), 0xFF2DD4BF.toInt(), 0xFF06B6D4.toInt(), 0xFF089E83.toInt()
         ),
         Palette(
-            "blue", "海蓝", R.style.Theme_HotShare_Blue,
+            "blue", R.string.theme_name_blue, R.style.Theme_HotShare_Blue,
             0xFF38BDF8.toInt(), 0xFF3B82F6.toInt(), 0xFF6366F1.toInt(), 0xFF1B78D6.toInt()
         ),
         Palette(
-            "rose", "玫粉", R.style.Theme_HotShare_Rose,
+            "rose", R.string.theme_name_rose, R.style.Theme_HotShare_Rose,
             0xFFFFB3C7.toInt(), 0xFFFB7185.toInt(), 0xFFE75480.toInt(), 0xFFD63D68.toInt()
         ),
         Palette(
-            "sunset", "暖橙", R.style.Theme_HotShare_Sunset,
+            "sunset", R.string.theme_name_sunset, R.style.Theme_HotShare_Sunset,
             0xFFFBBF24.toInt(), 0xFFFB923C.toInt(), 0xFFF43F5E.toInt(), 0xFFDE6A12.toInt()
         ),
         Palette(
-            "violet", "紫韵", R.style.Theme_HotShare_Violet,
+            "violet", R.string.theme_name_violet, R.style.Theme_HotShare_Violet,
             0xFFC4B5FD.toInt(), 0xFFA78BFA.toInt(), 0xFF6366F1.toInt(), 0xFF7440E0.toInt()
         ),
         Palette(
-            "deepnight", "深青夜间", R.style.Theme_HotShare_DeepNight,
+            "deepnight", R.string.theme_name_deepnight, R.style.Theme_HotShare_DeepNight,
             0xFF0D9488.toInt(), 0xFF14B8A6.toInt(), 0xFF0E7490.toInt(), 0xFF2DD4BF.toInt()
         )
     )

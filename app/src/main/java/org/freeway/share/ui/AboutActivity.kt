@@ -74,7 +74,7 @@ class AboutActivity : AppCompatActivity() {
                 }
             }
             val label = TextView(this).apply {
-                text = palette.displayName
+                text = this@AboutActivity.getString(palette.nameRes)
                 textSize = 12f
                 gravity = Gravity.CENTER
                 setPadding(0, (6 * resources.displayMetrics.density).toInt(), 0, 0)

@@ -205,7 +205,7 @@ class ShareActivity : AppCompatActivity() {
         } catch (e: Exception) {
             null
         }
-        return if (!name.isNullOrBlank()) name else (Build.MODEL ?: "朋友")
+        return if (!name.isNullOrBlank()) name else (Build.MODEL ?: getString(R.string.join_default_name))
     }
 
     /** Blocking prompt shown when sharing is attempted with no hotspot up. */

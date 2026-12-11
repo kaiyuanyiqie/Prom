@@ -37,8 +37,8 @@ android {
         applicationId = "org.freeway.share"
         minSdk = 24
         targetSdk = 34
-        versionCode = 13
-        versionName = "0.2.2"
+        versionCode = 14
+        versionName = "0.2.3"
 
         // Phase-1 test build ships arm64 only to keep the package lean.
         ndk {
